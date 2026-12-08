@@ -1,0 +1,9 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Obj/
+/Build*/
+**/bin/
+**/obj/
+.DS_Store
